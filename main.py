@@ -4,13 +4,13 @@
 import os
 import tempfile
 
-RECIPE = """Ayam Woku Belanga (Manado) — chicken drowned in a fiery golden sauce that smells like a thunderstorm over a spice market. Serves 3-4; 35 min.
-800g bone-in chicken, skin on. Paste: 8 shallots, 5 garlic, 10 red chilies, 8 bird's-eye chilies, 3cm turmeric, 2cm ginger, 4 candlenuts. Plus 2 lemongrass stalks bruised, 6 kaffir lime leaves torn, 1 pandan leaf knotted, 2 tomatoes wedged, 60g kemangi basil, 3 tbsp oil, 250ml water, 1.5 tsp salt, 1 tsp sugar, juice of 1 lime.
-1. Blend paste rough, not smooth. Fry in oil over medium heat 6-8 min, stirring, until deep orange and the oil splits out — this is where the flavor is born.
-2. Lemongrass, lime leaves, pandan, tomatoes in; 2 min until tomatoes collapse.
-3. Chicken, salt, sugar; toss 5 min on medium-high until every piece is lacquered.
-4. Water in, lid on, low simmer 15 min. Lid off, reduce 5-7 min until sauce clings glossy and meat pulls from the bone.
-5. Off heat: kemangi 30 seconds, lime juice, taste — it should hit hot, salty, sour in that order. Flood hot rice with sauce; eat with hands.
+RECIPE = """Ayam Woku Belanga (Manado) — chicken drowned in fiery golden sauce, smelling like a thunderstorm over a spice market. Serves 3-4; 35 min.
+800g bone-in chicken. Paste: 8 shallots, 5 garlic, 10 red chilies, 8 bird's-eye chilies, 3cm turmeric, 2cm ginger, 4 candlenuts. Plus 2 lemongrass stalks bruised, 6 kaffir lime leaves torn, 1 pandan leaf knotted, 2 tomatoes wedged, 60g kemangi basil, 3 tbsp oil, 250ml water, 1.5 tsp salt, 1 tsp sugar, juice of 1 lime.
+1. Blend paste rough. Fry in oil, medium heat, 6-8 min, stirring, until deep orange and oil splits out — flavor is born here.
+2. Lemongrass, lime leaves, pandan, tomatoes; 2 min until tomatoes collapse.
+3. Chicken, salt, sugar; toss 5 min medium-high until lacquered.
+4. Water, lid, low simmer 15 min. Uncover, reduce 5-7 min until glossy sauce clings, meat pulls from bone.
+5. Off heat: kemangi 30 sec, lime, taste hot-salty-sour in that order. Flood hot rice; eat with hands.
 """
 
 
